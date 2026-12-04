@@ -2,9 +2,6 @@ import numpy as np
 from scipy import optimize, stats
 
 #Problema 13)
-import numpy as np
-from scipy import stats
-
 u = 50
 std = 8
 n = 36
