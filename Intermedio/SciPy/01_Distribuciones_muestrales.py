@@ -16,3 +16,14 @@ cota_inferior=stats.norm.cdf((1180-u)/(std/np.sqrt(36)))
 resultado_b=cota_superior-cota_inferior
 x=(stats.norm.ppf(0.95))*(std/np.sqrt(36))+1200
 
+#Problema 2
+u=14.5
+s=2
+n=16
+confianza=0.95
+
+gl=n-1
+#P(|xm-u|>1), P(xm-u<13) +P(xm-u>15) 
+
+resultado=stats.t.cdf((13-14)/(s/np.sqrt(n)),gl)+1-stats.t.cdf((15-14)/(s/np.sqrt(n)),gl)
+student=stats.t.ppf((1-confianza)/2,gl)
